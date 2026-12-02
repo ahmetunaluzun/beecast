@@ -22,7 +22,7 @@
 
     <main id="content" class="doc">
       <h1>Privacy policy</h1>
-      <p class="meta">Version 1.13.0 · Effective 2 December 2026 · Covers every version of the Bee Cast app and this site</p>
+      <p class="meta">Version 1.13.1 · Effective 2 December 2026 · Covers every version of the Bee Cast app and this site</p>
 
       <div class="short">
         <p>In short: Bee Cast collects no data from you and sends nothing to us.</p>
@@ -91,6 +91,7 @@
         <table>
           <thead><tr><th>Version</th><th>Date</th><th>Changed section</th><th>Old value</th><th>New value</th><th>Reason</th></tr></thead>
           <tbody>
+            <tr><td>1.13.1</td><td>2026-12-02</td><td>Google Drive sync</td><td>Did not describe a way to recover a forgotten PIN</td><td>"Forgot PIN" re-confirms the Google account through google.com/device; it only checks whether it is the same linked account and removes the main profile PIN on this device; nothing new is stored and nothing is sent to us</td><td>New feature: Forgot PIN</td></tr>
             <tr><td>1.13.0</td><td>2026-12-02</td><td>What is stored on your device; Backup and transfer (phone and Drive sync)</td><td>Profile name, colour, kids setting and age band</td><td>Also the main profile mark, a one-way hash of the profile PIN and the 18+ setting (hidden / with PIN / shown); the PIN hash only travels with the encrypted phone sync on your local network and is not written to the Drive sync file</td><td>New feature: profile lock</td></tr>
             <tr><td>1.12.0</td><td>13.11.2026</td><td>Stored on your device</td><td>Did not say how playlist details and stream addresses are stored</td><td>In versions after 0.7.4 stream addresses are stored without the username and password; in the Windows version playlist details are stored encrypted on disk with Windows data protection (DPAPI)</td><td>Safer storage of sign-in details on the device</td></tr>
             <tr><td>1.11.0</td><td>03.11.2026</td><td>Backup and moving (Drive sync); Stored on your device</td><td>Sync does not carry playlist details</td><td>If playlist sync is on, playlist details go into the sync file as a section encrypted with the sync password; only the salt and time are readable; the password and key never go to Drive or to us; the derived key is stored on the device</td><td>New feature: encrypted playlist sync</td></tr>

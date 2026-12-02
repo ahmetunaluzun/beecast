@@ -22,7 +22,7 @@
 
     <main id="icerik" class="doc">
       <h1>Gizlilik politikası</h1>
-      <p class="meta">Sürüm 1.13.0 · Yürürlük: 2 Aralık 2026 · Kapsam: Bee Cast uygulamasının tüm sürümleri ve bu site</p>
+      <p class="meta">Sürüm 1.13.1 · Yürürlük: 2 Aralık 2026 · Kapsam: Bee Cast uygulamasının tüm sürümleri ve bu site</p>
 
       <div class="short">
         <p>Kısaca: Bee Cast senden hiçbir veri toplamaz ve bize hiçbir şey göndermez.</p>
@@ -91,6 +91,7 @@
         <table>
           <thead><tr><th>Sürüm</th><th>Tarih</th><th>Değişen alan</th><th>Eski değer</th><th>Yeni değer</th><th>Neden</th></tr></thead>
           <tbody>
+            <tr><td>1.13.1</td><td>02.12.2026</td><td>Google Drive ile senkron</td><td>PIN'i unutma yolu yazmıyordu</td><td>"PIN'i unuttum" Google hesabını google.com/device ile yeniden doğrular; yalnız bağlı hesapla aynı mı diye bakar, bu cihazda ana profil PIN'ini kaldırır; yeni bir şey saklanmaz, bize bir şey gitmez</td><td>Yeni özellik: PIN'i unuttum</td></tr>
             <tr><td>1.13.0</td><td>02.12.2026</td><td>Cihazında saklananlar; Yedekleme ve taşıma (telefonla ve Drive ile senkron)</td><td>Profilin adı, rengi, çocuk ayarı ve yaş bandı</td><td>Ek olarak ana profil işareti, profil PIN'inin geri çevrilemez karması ve +18 ayarı (gizli / PIN ile / açık); PIN karması yalnız yerel ağdaki şifreli telefon senkronunda, Drive senkron dosyasına yazılmaz</td><td>Yeni özellik: profil kilidi</td></tr>
             <tr><td>1.12.0</td><td>13.11.2026</td><td>Cihazında saklananlar</td><td>Playlist bilgilerinin ve yayın adreslerinin nasıl saklandığı yazmıyordu</td><td>0.7.4'ten sonraki sürümlerde yayın adresleri kullanıcı adı ve şifre olmadan saklanır; Windows sürümünde playlist bilgileri diskte Windows veri korumasıyla (DPAPI) şifreli saklanır</td><td>Giriş bilgilerinin cihazda daha güvenli saklanması</td></tr>
             <tr><td>1.11.0</td><td>03.11.2026</td><td>Yedekleme ve taşıma (Drive ile senkron); Cihazında saklananlar</td><td>Senkron playlist bilgilerini taşımaz</td><td>Playlist eşitlemesi açılırsa playlist bilgileri senkron şifresiyle şifreli bölüm olarak senkron dosyasına girer; açıkta yalnız tuz ve saat; şifre ve anahtar Drive’a ve bize gitmez; cihazda türetilmiş anahtar saklanır</td><td>Yeni özellik: şifreli playlist senkronu</td></tr>
